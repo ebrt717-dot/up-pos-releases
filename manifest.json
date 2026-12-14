@@ -2,7 +2,7 @@
   "moduleName": "UP POS",
   "version": "1.49.3.0",
   "url": "https://github.com/ebrt717-dot/up-pos-releases/releases/download/v1.49.3.0/UP-POS-Setup-1.49.3.0.exe",
-  "md5Hash": "9f167500ce09689cf3617289849d4bff",
+  "md5Hash": "c984c78eb57e09e9a3e93cc205070d01",
   "description": "UP POS 1.49.3.0 — المكتب الخلفي + إنشاء الحساب عند أول تشغيل + قناة التحديث الخاصة (بدون ترخيص Aronium القديم).",
   "dependsOn": "UP POS",
   "minVersion": "1.49.0.0"
